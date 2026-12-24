@@ -1,0 +1,13 @@
+*.mp4
+*.exe
+**/Arduino IDE/
+**/Драйвера для Arduino UNO/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+build/
+*.hex
+*.elf
+.env
+local/
